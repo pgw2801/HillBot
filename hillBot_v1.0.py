@@ -115,5 +115,18 @@ async def predictGrade(ctx):
         await ctx.send("you're cooked lol")
 
 
+#I'm adding stuff here for my bioinfo final (Paxton, 2026 Semester 1)
+#currently WIP please don't kill me I've never worked with a discord bot
+
+@client.command()
+async def fortuneCookie(ctx):
+    
+
+
+@client.command()
+async def observe(ctx, user:discord.User):
+    time = datetime.now(timezone.utc)
+    
+
 # This should be placed at the very last line of the code. no code after this will be exicuted
 client.run(TOKEN)
